@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
   "app": "amy-fx-pro",
-  "updatedAt": "2026-12-30T12:07:04.073Z",
+  "updatedAt": "2026-12-31T00:15:20.960Z",
   "videos": [
+    {
+      "id": "cloud_vid_0039718d66508b6f",
+      "sha256": "0039718d66508b6fd46ffa9b628fb81b7847c317417802193a37a70f82ffed74",
+      "title": "ssstik.io 1798676059301",
+      "category": "Setup XAU",
+      "tags": [
+        "video pembelajaran",
+        "media"
+      ],
+      "notes": "File ssstik.io_1798676059301.mp4 diupload ke Media Utama.",
+      "fileName": "ssstik.io_1798676059301.mp4",
+      "cloudPath": "videos/0039718d66508b6f_ssstik-io-1798676059301.mp4",
+      "mediaUrl": "https://raw.githubusercontent.com/suhaimitoamy/Amy-fx/cloud-videos/videos/0039718d66508b6f_ssstik-io-1798676059301.mp4",
+      "thumbnailUrl": "",
+      "mediaType": "video/mp4",
+      "size": 4746603,
+      "uploadedAt": "2026-12-31T00:15:20.960Z",
+      "updatedAt": "2026-12-31T00:15:20.960Z"
+    },
     {
       "id": "cloud_vid_977b5041c23f71a6",
       "sha256": "977b5041c23f71a6d50429473dda6ea1923814e60c024515f21066eb31187f50",
